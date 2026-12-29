@@ -1,160 +1,146 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FF8C00,4A4A4A,1E90FF&height=200&section=header&text=Cristian%20Moreira&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Analista%20de%20Datos%20%7C%20Data%20Scientist%20%7C%20Data%20Engineer&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FE7301,50:FF6200,100:111111&height=190&section=header&text=Cristian%20Moreira&fontSize=52&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Analista%20de%20Datos%20%7C%20Data%20Scientist%20%7C%20Data%20Engineer%20%7C%20Developer&descAlignY=60&descSize=16" width="100%" alt="Cristian Moreira — Analista de Datos, Data Scientist, Data Engineer y Developer" />
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=FF8C00&center=true&vCenter=true&width=700&lines=Analista+de+Datos;Data+Scientist;Data+Engineer;Estudiante+de+Ingenier%C3%ADa+en+Sistemas;Excel+Avanzado)](https://git.io/typing-svg)
+**Tus datos ya existen. Los convierto en decisiones.**
+
+Analista de Datos · Data Scientist · Data Engineer · Full Stack Developer
+
+12+ años en retail y consumo masivo · Resistencia, Chaco
+
+[![Sitio](https://img.shields.io/badge/moreiracristian.com.ar-FE7301?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.moreiracristian.com.ar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moreiracristian/)
+[![Email](https://img.shields.io/badge/moreiracristian%402moreit.com-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moreiracristian@2moreit.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/543624024589)
 
 </div>
 
 ---
 
-## 👋 Hola, soy Cristian
+## Sobre mí
 
-Estudiante de **Ingeniería en Sistemas de la Información** en la UTN, graduado en **Data Science** en Henry y con diplomatura en **Business Intelligence** en UTN e-Learning.
+Trabajé más de una década en retail y consumo masivo — Falabella, Cencosud, Sodimac, Cetrogar. Ahí aprendí que los problemas de datos son problemas de negocio: márgenes que se erosionan, stock que se inmoviliza y reportes que nadie lee.
 
-Mi esencia está en el **análisis y la comunicación**: transformar datos crudos en decisiones concretas y medibles. Actualmente desarrollando **[Elitian](https://github.com/moreiracristian/ElitianWeb)**, un e-commerce eco-consciente con análisis predictivo, sistemas de recomendación y clusterización de clientes integrados.
+Hoy trabajo en cuatro frentes que se alimentan entre sí: **análisis y Business Intelligence** para leer el negocio, **Data Science** para predecir, **Data Engineering** para dejar una base confiable, y **desarrollo** para llevar esas soluciones a productos, APIs y sitios.
 
-> *"Pasar de vagas opiniones a decisiones fundamentadas — desde datos a insights que mejoran procesos."*
+Acompaño a PyMEs que quieren crecer y no tienen un equipo de datos propio. Primero ordeno lo que ya registran y dejo una lectura clara. Cuando el problema lo pide, construyo el pipeline, el modelo o la aplicación.
 
-- 🎯 **Intereses**: Análisis de datos · Data Science · Data Engineering · Automatización · Inteligencia Artificial · Excel Avanzado · Business Intelligence · Cine · Sostenibilidad
-- 🌱 **Aprendiendo**: Creo que aprender es un ciclo continuo: primero **analizar** — entender el problema, los datos, el contexto; luego **desarrollar** — construir con propósito, iterar, mejorar. No se aprende para acumular conocimiento sino para transformarlo en valor real. Cada proyecto es un nuevo ciclo. Actualmente profundizando en **LLMs**, **MLOps** y análisis predictivo avanzado.
-- 📍 **Argentina**
+> Pasar de vagas opiniones a decisiones fundamentadas: de datos a insights que mejoran procesos.
+
+- **Formación:** Ingeniería en Sistemas (UTN), Data Science (Henry), Diplomatura en Business Intelligence (UTN e-Learning) y **Diplomatura en Microsoft Power BI (UTN Learning)**
+- **Enfoque:** Análisis de datos · Power BI · Machine Learning · pipelines · Python · SQL · desarrollo full stack
+- **Sitio:** [www.moreiracristian.com.ar](https://www.moreiracristian.com.ar)
 
 ---
 
-## 🛠️ Stack tecnológico
+## Formación
 
-**Lenguajes**
+| Trayecto | Institución | Estado |
+| :--- | :--- | :--- |
+| Ingeniería en Sistemas de la Información | Universidad Tecnológica Nacional | En curso |
+| Data Science (+800 hs) | Henry | Completado |
+| Diplomatura en Business Intelligence | Centro de e-Learning UTN FRBA | Completado |
+| **Diplomatura en Microsoft Power BI** | **UTN Learning · Centro de e-Learning UTN BA** | **Completado** |
+| Data Analytics | Informatorio Chaco | Completado |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+La diplomatura en **Microsoft Power BI** cubre modelado, Power Query, DAX, visualizaciones avanzadas, seguridad a nivel de fila y publicación de tableros para lectura de negocio.
 
-**Machine Learning & IA**
+---
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge&logo=xgboost&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-026C00?style=for-the-badge&logo=lightgbm&logoColor=white)
-![imbalanced-learn](https://img.shields.io/badge/imbalanced--learn-FF8C00?style=for-the-badge&logo=python&logoColor=white)
+## En qué trabajo
 
-**Datos & Visualización**
+| Rol | Qué construyo |
+| :--- | :--- |
+| **Analista de Datos / BI** | Tableros en Power BI, KPIs, márgenes, inventario y reportes que se actualizan solos |
+| **Data Scientist** | Modelos de clasificación, recomendación, NLP y forecast, validados contra lo que realmente pasó |
+| **Data Engineer** | ETL, pipelines con Python, SQL y Airflow, y bases analíticas en PostgreSQL listas para BI |
+| **Developer** | APIs, dashboards y productos web con FastAPI, Django, Next.js y React |
+
+---
+
+## Stack
+
+**Business Intelligence**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoft&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Data Science, ingeniería y desarrollo**
+
+<div align="center">
+
+![Stack](https://skillicons.dev/icons?i=py,sklearn,tensorflow,pytorch,fastapi,postgres,mysql,mongodb,docker,git,githubactions,azure,django,nextjs,react,ts,js&perline=9)
+
+</div>
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
-**APIs & Frameworks**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**Big Data & Cloud**
-
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apache-hadoop&logoColor=black)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-
-**DevOps & Bases de datos**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
 ---
 
-## 🚀 Proyectos destacados
+## Proyectos
 
-### 🌿 ARCOPE — Sostenibilidad y Rentabilidad para Uber NYC
+### Análisis y Business Intelligence
 
-[![ARCOPE](https://github-readme-stats.vercel.app/api/pin/?username=David-I-X&repo=ETL-P&theme=radical&hide_border=true&bg_color=0d1117)](https://github.com/moreiracristian/Henry-Arcope-PF)
+**Tablero comercial · Power BI**  
+Modelo y tablero de ventas de punta a punta: 1.000 órdenes, 200 clientes y canales físico y digital. KPIs de inicio, resumen por provincia y una vista específica de Buenos Aires.  
+`Power BI` `Power Query` `DAX` · [Ver caso en el sitio →](https://www.moreiracristian.com.ar)
 
-Análisis del impacto ambiental de la operación de Uber en Nueva York. Identifica oportunidades donde adoptar vehículos eléctricos podría **reducir los costos operativos hasta un 40%**. Incluye dashboard interactivo deployado en Streamlit.
+**Costos, pricing y márgenes**  
+Modelos en Excel para leer estructura de costos, promociones y margen por categoría, con seguimiento comercial en Power BI.  
+`Excel avanzado` `Power BI` `Pricing` · [Ver caso en el sitio →](https://www.moreiracristian.com.ar)
 
-🔗 [Ver aplicación en vivo →](https://appdatahenry-87lszgg2bsmmvdzwb9mxwq.streamlit.app/~/+/?page=inicio)
+**PIDA · Acceso a internet en Argentina**  
+Análisis con datos de ENACOM: cobertura, velocidad y tecnología por localidad. KPIs accionables y dashboard en Power BI para leer brechas de infraestructura.  
+`Python` `Pandas` `Power BI` · [Ver repositorio →](https://github.com/moreiracristian/Henry-PIDA-CM)
 
-`Python` `Pandas` `MySQL` `Scikit-learn` `Streamlit`
+### Data Science y Data Engineering
 
----
+**ARCOPE · Uber NYC**  
+Data product de sostenibilidad y rentabilidad: ETL, data warehouse, modelos de eficiencia y dashboard. Identifica dónde una flota eléctrica podría bajar costos operativos hasta un 40%.  
+`Python` `MySQL` `Airflow` `Streamlit` `Scikit-learn` · [Ver repositorio →](https://github.com/moreiracristian/Henry-Arcope-PF)
 
-### 🌐 PIDA — Acceso a Internet en Argentina
+**PIMLOps · Recomendación de películas**  
+API REST con recomendaciones por similitud de contenido. Pipeline de MLOps: ingesta, transformación, modelado y exposición como servicio.  
+`Python` `Scikit-learn` `FastAPI` · [Ver repositorio →](https://github.com/moreiracristian/Henry-PIMLOps-CM)
 
-[![PIDA](https://github-readme-stats.vercel.app/api/pin/?username=moreiracristian&repo=Henry-PIDA-CM&theme=radical&hide_border=true&bg_color=0d1117)](https://github.com/moreiracristian/Henry-PIDA-CM)
+**Análisis de sentimientos IMDB**  
+Clasificador NLP de reseñas. Compara modelos supervisados y trata el desbalance de clases con técnicas de oversampling.  
+`Python` `NLP` `Scikit-learn` · [Ver repositorio →](https://github.com/moreiracristian/imdb_proyect)
 
-Dashboard integral sobre el acceso a internet por localidad, tecnología y velocidad. Mapea brechas críticas de infraestructura para orientar decisiones de política pública y expansión de servicios.
+### Desarrollo
 
-`Python` `Pandas` `NumPy` `Scikit-learn` `Power BI`
+**Sitio profesional**  
+Sitio de analista de datos para PyMEs: servicios, casos, blog y contacto. Construido en Next.js, con versión en español e inglés.  
+`Next.js` `TypeScript` `Tailwind` · [Ver repositorio →](https://github.com/moreiracristian/moreiracristian.web) · [Sitio en vivo →](https://www.moreiracristian.com.ar)
 
----
-
-### 🎬 PIMLOps — Sistema de Recomendación de Películas
-
-[![PIMLOps](https://github-readme-stats.vercel.app/api/pin/?username=moreiracristian&repo=Henry-PIMLOps-CM&theme=radical&hide_border=true&bg_color=0d1117)](https://github.com/moreiracristian/Henry-PIMLOps-CM)
-
-API REST con recomendaciones de películas basadas en similitud de contenido. Pipeline completo de MLOps: ingesta, transformación, modelado y exposición como servicio.
-
-`Python` `Pandas` `Scikit-learn` `FastAPI`
-
----
-
-### 💬 Análisis de Sentimientos IMDB
-
-[![IMDB](https://github-readme-stats.vercel.app/api/pin/?username=moreiracristian&repo=imdb_proyect&theme=radical&hide_border=true&bg_color=0d1117)](https://github.com/moreiracristian/imdb_proyect)
-
-Clasificador NLP de reseñas de películas. Aborda el reto de datasets desbalanceados con técnicas de oversampling y comparación sistemática de múltiples modelos supervisados.
-
-`Python` `Pandas` `Scikit-learn` `imbalanced-learn`
+**Elitian · E-commerce**  
+Plataforma de productos naturales con tienda, blog y pagos. Backend en Django REST y frontend en Next.js.  
+`Django` `Next.js` `PostgreSQL` · [Ver repositorio →](https://github.com/moreiracristian/ElitianWeb)
 
 ---
 
-### 🛒 Elitian — E-commerce Ecoconsciente
+## Conectemos
 
-[![Elitian](https://github-readme-stats.vercel.app/api/pin/?username=ElianaInes&repo=ElitianWeb&theme=radical&hide_border=true&bg_color=0d1117)](https://github.com/moreiracristian/ElitianWeb)
-
-Desarrollé un sitio e-commerce de productos naturales y ecológicos con blog temático integrado. Conecta emprendedores locales con consumidores conscientes, fomentando el consumo responsable y el cuidado del planeta.
-
-`Python` `HTML` `CSS` `JavaScript`
-
----
-
-## 📊 GitHub Stats
+Si tenés un problema de datos, un modelo por construir o un producto por desarrollar, escribime. La primera conversación sirve para ubicar el problema.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=moreiracristian&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=moreiracristian&layout=compact&theme=radical&hide_border=true&bg_color=0d1117)
+[![Sitio](https://img.shields.io/badge/Sitio-FE7301?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.moreiracristian.com.ar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moreiracristian/)
+[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moreiracristian@2moreit.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/543624024589)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=moreiracristian&theme=radical&hide_border=true&background=0d1117)
+<br/>
 
-</div>
-
----
-
-## 🤝 Conectemos
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moreiracristian/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/moreiracristian)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moreiracristianmiguel@gmail.com)
+<sub>2moreit · Analista de Datos · Data Scientist · Data Engineer · Developer</sub>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1E90FF,4A4A4A,FF8C00&height=120&section=footer" width="100%"/>
-<!--  -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:FF6200,100:FE7301&height=110&section=footer" width="100%" alt="" />
